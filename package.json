@@ -1,0 +1,37 @@
+{
+  "name": "@leozhang325/media-desk",
+  "version": "2.7.2",
+  "description": "AGH 社区插件。一句话记灵感，一键成稿：口播脚本、标题、视频封面、配图和黑白线稿分镜。",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "media-desk"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/woniuniuniu/agh-media-desk.git"
+  },
+  "homepage": "https://bozhufarm.com/",
+  "bugs": "https://github.com/woniuniuniu/agh-media-desk/issues",
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
